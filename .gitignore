@@ -6,3 +6,6 @@ _pesquisa/
 _teste-real/
 node_modules/
 testes/.provisorio/
+
+!src/dados/
+!src/dados/*.js
