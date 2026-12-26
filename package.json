@@ -1,0 +1,14 @@
+{
+  "name": "nada-some-bot",
+  "version": "1.0.0",
+  "description": "Robô de Telegram que mostra mensagens apagadas e editadas. Grátis, com apoio voluntário em Stars.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "ligar": "node src/vigia.js",
+    "testar": "node --test testes/*.test.js"
+  }
+}

@@ -1,0 +1,8 @@
+dados/
+segredos/
+registros/
+config.json
+_pesquisa/
+_teste-real/
+node_modules/
+testes/.provisorio/
